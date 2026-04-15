@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rólunk | Schmeider Kft.</title>
+  <meta name="description" content="Ismerje meg a Schmeider Kft. történetét, küldetését és az innovatív elektronikai megoldásaink mögött álló csapatot.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigáció -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">S</div>
+        Schmeider Kft.
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Főoldal</a></li>
+        <li><a href="rolunk.html" class="active">Rólunk</a></li>
+        <li><a href="termekek.html">Termékek</a></li>
+        <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+        <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        <li>
+          <a href="kosar.html" class="cart-link">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM20 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="cart-count" id="cart-count"></span>
+          </a>
+        </li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Oldal Hero -->
+  <section class="page-hero">
+    <h1>A Schmeider Kft.-ről</h1>
+    <p>Úttörők az elektronikai innovációban 1999 óta. Ismerje meg történetünket, küldetésünket és az embereket, akik mindezt lehetővé teszik.</p>
+  </section>
+
+  <!-- Történetünk -->
+  <section class="about-story">
+    <div class="about-content">
+      <div class="about-text">
+        <h2>Történetünk</h2>
+        <p>1999-ben alapítva Budapesten, a Schmeider Kft. egy kis elektronikai szervizműhely volt, amelyet Schmeider László mérnök vezetett. A technológia iránti szenvedéllyel és a minőség iránti megingathatatlan elkötelezettséggel László szerény műhelyét Közép-Európa egyik legelismertebb elektronikai forgalmazójává alakította.</p>
+        <p>Az elmúlt 25 évben helyi beszállítóból nemzetközi partnerré nőttünk, több mint 12 000 ügyfelet szolgálva ki 35 országban. Utunkat a folyamatos innováció, a vezető gyártókkal való stratégiai partnerségek és az ügyfél-elégedettség iránti lankadatlan összpontosítás jellemzi.</p>
+        <p>Ma a Schmeider Kft. budapesti, korszerű központunkból működik, bécsi, prágai és varsói elosztóközpontokkal. Több mint 150 elkötelezett szakembert alkalmazunk, akik osztoznak alapítónk elektronikai kiválóság iránti szenvedélyében.</p>
+      </div>
+      <div class="about-image">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 21h18M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3l2-4h14l2 4M5 21V10.85M19 21V10.85M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Küldetés & Jövőkép -->
+  <section class="features" style="background: var(--white);">
+    <div class="section-header">
+      <p class="section-subtitle">Célunk</p>
+      <h2 class="section-title">Küldetés & Jövőkép</h2>
+    </div>
+    <div class="features-grid" style="max-width: 900px; grid-template-columns: repeat(2, 1fr);">
+      <div class="feature-card" style="border-left: 4px solid var(--primary);">
+        <h3>Küldetésünk</h3>
+        <p>Mérnököket, gyártókat és innovátorokat felhatalmazni megbízható, kiváló minőségű elektronikai alkatrészekkel és szakértői műszaki támogatással, lehetővé téve számukra, hogy ötleteiket hatékonyan és költséghatékony módon valóra váltsák.</p>
+      </div>
+      <div class="feature-card" style="border-left: 4px solid var(--primary-light);">
+        <h3>Jövőképünk</h3>
+        <p>Európa legmegbízhatóbb elektronikai partnerévé válni, amelyet kivételes termékminőségéről, műszaki szaktudásáról és a fenntartható technológiai megoldások előrehaladása iránti elkötelezettségéről ismernek.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alapértékek -->
+  <section class="values">
+    <div class="section-header">
+      <p class="section-subtitle">Mi Hajt Minket</p>
+      <h2 class="section-title">Alapértékeink</h2>
+      <p class="section-desc">Ezek az elvek vezérlik minden döntésünket és minden interakciónkat.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div class="value-content">
+          <h3>Minőség Elsősorban</h3>
+          <p>Soha nem alkuszunk a minőségben. Minden eladott alkatrész megfelel a legmagasabb nemzetközi szabványoknak és szigorú tesztelésen esik át.</p>
+        </div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+          </svg>
+        </div>
+        <div class="value-content">
+          <h3>Ügyfél-partnerség</h3>
+          <p>Ügyfeleink sikerének partnereinek tekintjük magunkat. Az Ön kihívásai a mi kihívásaink, az Ön győzelmei a mi győzelmeink.</p>
+        </div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+          </svg>
+        </div>
+        <div class="value-content">
+          <h3>Folyamatos Innováció</h3>
+          <p>A technológia soha nem áll meg, és mi sem. Folyamatosan új termékeket, folyamatokat és módokat keresünk, hogy jobban szolgáljuk Önt.</p>
+        </div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div class="value-content">
+          <h3>Fenntarthatóság</h3>
+          <p>Elkötelezettek vagyunk a környezetbarát gyakorlatok mellett, a környezetbarát csomagolástól az energiahatékony alkatrészek népszerűsítéséig.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Csapat Szekció -->
+  <section class="team">
+    <div class="section-header">
+      <p class="section-subtitle">A Sikerünk Mögötti Emberek</p>
+      <h2 class="section-title">Vezetői Csapatunk</h2>
+      <p class="section-desc">Ismerje meg a Schmeider Kft.-t előrevivő tapasztalt szakembereket.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-member">
+        <div class="member-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+          </svg>
+        </div>
+        <div class="member-info">
+          <h3>Schmeider Márton</h3>
+          <p>Vezérigazgató & Elnök</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="member-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+          </svg>
+        </div>
+        <div class="member-info">
+          <h3>Dr. Varga Katalin</h3>
+          <p>Technológiai Igazgató</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="member-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+          </svg>
+        </div>
+        <div class="member-info">
+          <h3>Kovács András</h3>
+          <p>Üzemeltetési Igazgató</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="member-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+          </svg>
+        </div>
+        <div class="member-info">
+          <h3>Nagy Eszter</h3>
+          <p>Értékesítési Igazgató</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tanúsítványok -->
+  <section class="features">
+    <div class="section-header">
+      <p class="section-subtitle">Bizalom & Megfelelőség</p>
+      <h2 class="section-title">Tanúsítványaink</h2>
+      <p class="section-desc">Elismert tanúsítványokon keresztül tartjuk fenn a legmagasabb iparági szabványokat.</p>
+    </div>
+    <div class="features-grid" style="max-width: 900px; grid-template-columns: repeat(3, 1fr);">
+      <div class="feature-card" style="text-align: center;">
+        <div class="feature-icon" style="margin: 0 auto 1.5rem;">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+        </div>
+        <h3>ISO 9001:2015</h3>
+        <p>Minőségirányítási Rendszer</p>
+      </div>
+      <div class="feature-card" style="text-align: center;">
+        <div class="feature-icon" style="margin: 0 auto 1.5rem;">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3>ISO 14001:2015</h3>
+        <p>Környezetirányítás</p>
+      </div>
+      <div class="feature-card" style="text-align: center;">
+        <div class="feature-icon" style="margin: 0 auto 1.5rem;">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+          </svg>
+        </div>
+        <h3>CE Tanúsítvány</h3>
+        <p>Európai Megfelelőség</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Szekció -->
+  <section class="cta">
+    <div class="cta-content">
+      <h2>Csatlakozzon Növekvő Családunkhoz</h2>
+      <p>Legyen szó ügyfélről, partnerről vagy jövőbeli csapattagról, szívesen kapcsolatba lépnénk Önnel.</p>
+      <a href="kapcsolat.html" class="btn btn-primary">Kapcsolatfelvétel</a>
+    </div>
+  </section>
+
+  <!-- Lábléc -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          Schmeider Kft.
+        </a>
+        <p>Vezető elektronikai megoldások szolgáltatója 1999 óta. Minőségi alkatrészeket és innovatív technológiát szállítunk vállalkozások számára világszerte.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Termékek</h4>
+        <ul>
+          <li><a href="termekek.html">Mikrovezérlők</a></li>
+          <li><a href="termekek.html">Tápegységek</a></li>
+          <li><a href="termekek.html">Szenzorok</a></li>
+          <li><a href="termekek.html">Csatlakozók</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Vállalat</h4>
+        <ul>
+          <li><a href="rolunk.html">Rólunk</a></li>
+          <li><a href="rolunk.html">Csapatunk</a></li>
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="hirek.html">Hírek</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Támogatás</h4>
+        <ul>
+          <li><a href="#">Dokumentáció</a></li>
+          <li><a href="gyik.html">GYIK</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="#">Garancia</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Schmeider Kft. Minden jog fenntartva.</p>
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

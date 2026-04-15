@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GYIK | Schmeider Kft.</title>
+  <meta name="description" content="Gyakran Ismételt Kérdések - Schmeider Kft. Találja meg a válaszokat rendeléssel, szállítással, garanciával és termékeinkkel kapcsolatos kérdéseire.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigáció -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">S</div>
+        Schmeider Kft.
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Főoldal</a></li>
+        <li><a href="rolunk.html">Rólunk</a></li>
+        <li><a href="termekek.html">Termékek</a></li>
+        <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+        <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        <li>
+          <a href="kosar.html" class="cart-link">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM20 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="cart-count" id="cart-count"></span>
+          </a>
+        </li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Oldal Hero -->
+  <section class="page-hero">
+    <h1>Gyakran Ismételt Kérdések</h1>
+    <p>Találja meg a válaszokat a leggyakrabban feltett kérdésekre rendeléssel, szállítással és termékeinkkel kapcsolatban.</p>
+  </section>
+
+  <!-- GYIK Szekció -->
+  <section class="faq-section">
+    <div class="faq-container">
+      <!-- Rendelés és Fizetés -->
+      <div class="faq-category">
+        <h2>Rendelés és Fizetés</h2>
+        
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Hogyan rendeelhetek a webshopból?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>A rendelés egyszerű: böngéssze át termékeinket, adja hozzá a kiválasztott termékeket a kosárhoz, majd kattintson a "Megrendelés" gombra. Kitöltés után munkatársaink felveszik Önnel a kapcsolatot a rendelés megerősítése és a fizetési részletek egyeztetése céljából.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Milyen fizetési módokat fogadnak el?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Elfogadunk banki átutalást, bankkártyás fizetést (Visa, Mastercard), valamint vállalati ügyfelek számára halasztott fizetést is biztosítunk egyedi megállapodás alapján. Nagyobb rendelések esetén részletfizetési lehetőséget is kínálunk.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Van-e minimális rendelési érték?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Nincs minimális rendelési érték. Akár egyetlen alkatrészt is megrendelhet tőlünk. Viszont 50 000 Ft feletti rendelés esetén a szállítás ingyenes!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Szállítás -->
+      <div class="faq-category">
+        <h2>Szállítás</h2>
+        
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Mennyi a szállítási idő?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Raktáron lévő termékek esetén a szállítási idő 1-3 munkanap Magyarországon belül. Sürgős rendelések esetén express szállítást is biztosítunk 24 órán belül (külön díj ellenében). Európai szállítás általában 3-7 munkanapot vesz igénybe.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Mennyibe kerül a szállítás?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>A szállítási költség 1 990 Ft Magyarországon belül. 50 000 Ft feletti rendelés esetén a szállítás ingyenes! Nemzetközi szállítás esetén a költség a célországtól és a csomag súlyától függ - kérjen egyedi árajánlatot.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Szállítanak külföldre is?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Igen! Az Európai Unió minden országába szállítunk, valamint Svájcba, az Egyesült Királyságba és számos más országba. Bécsi, prágai és varsói elosztóközpontjainknak köszönhetően gyorsan és kedvező áron érünk el számos régiót.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Garancia és Visszaküldés -->
+      <div class="faq-category">
+        <h2>Garancia és Visszaküldés</h2>
+        
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Milyen garanciát kapok a termékekre?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Minden termékünkre legalább 12 hónap garanciát vállalunk. Egyes prémium termékek esetén ez akár 24-36 hónap is lehet. A garancia a gyártási hibákra és az eredeti specifikációktól való eltérésre terjed ki.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Hogyan érvényesíthetem a garanciát?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Garanciális probléma esetén lépjen kapcsolatba ügyfélszolgálatunkkal e-mailben (support@schmeider.hu) vagy telefonon. Küldje el a hibás terméket a rendelési számmal együtt, és 5-10 munkanapon belül megvizsgáljuk és cseréljük vagy javítjuk.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Visszaküldhetem a terméket, ha meggondoltam magam?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Igen, 14 napon belül indoklás nélkül visszaküldheti a terméket, amennyiben az eredeti, bontatlan csomagolásban van. A visszaküldés költsége a vásárlót terheli, kivéve hibás vagy téves szállítás esetén.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Termékek és Műszaki Kérdések -->
+      <div class="faq-category">
+        <h2>Termékek és Műszaki Kérdések</h2>
+        
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Hogyan találom meg a megfelelő alkatrészt?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Böngéssze kategóriáinkat, vagy használja a keresőt a termék nevével vagy cikkszámával. Ha nem biztos a megfelelő alkatrészben, vegye fel velünk a kapcsolatot - mérnöki csapatunk ingyenes konzultációt biztosít az optimális megoldás kiválasztásához.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Kaphatok műszaki adatlapokat a termékekhez?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Igen, minden termékünkhöz elérhetőek a gyártói adatlapok (datasheet), kapcsolási rajzok és alkalmazási útmutatók. Ezeket kérésre e-mailben elküldjük, vagy regisztrált ügyfeleink közvetlenül letölthetik az ügyfélportálról.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Tudnak segíteni egyedi fejlesztésben?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Természetesen! K+F csapatunk egyedi elektronikai megoldásokat tervez és fejleszt. Szolgáltatásaink közé tartozik az áramkörtervezés, PCB layout, firmware fejlesztés és prototípus készítés. Kérjen ingyenes konzultációt a Kapcsolat oldalon!</p>
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>A termékek eredetiek és tanúsítványozottak?</span>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Igen, kizárólag eredeti, gyártói tanúsítvánnyal rendelkező termékeket forgalmazunk. Minden beszállítónkat gondosan ellenőrizzük, és hamisításvizsgálatot végzünk a termékminőség biztosítása érdekében. ISO 9001 tanúsított minőségirányítási rendszerünk garantálja a megbízhatóságot.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Szekció -->
+  <section class="cta">
+    <div class="cta-content">
+      <h2>Nem Találta Meg a Választ?</h2>
+      <p>Csapatunk készen áll válaszolni minden további kérdésére. Lépjen velünk kapcsolatba!</p>
+      <a href="kapcsolat.html" class="btn btn-primary">Kapcsolatfelvétel</a>
+    </div>
+  </section>
+
+  <!-- Lábléc -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          Schmeider Kft.
+        </a>
+        <p>Vezető elektronikai megoldások szolgáltatója 1999 óta. Minőségi alkatrészeket és innovatív technológiát szállítunk vállalkozások számára világszerte.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Termékek</h4>
+        <ul>
+          <li><a href="termekek.html">Mikrovezérlők</a></li>
+          <li><a href="termekek.html">Tápegységek</a></li>
+          <li><a href="termekek.html">Szenzorok</a></li>
+          <li><a href="termekek.html">Csatlakozók</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Vállalat</h4>
+        <ul>
+          <li><a href="rolunk.html">Rólunk</a></li>
+          <li><a href="rolunk.html">Csapatunk</a></li>
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="hirek.html">Hírek</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Támogatás</h4>
+        <ul>
+          <li><a href="#">Dokumentáció</a></li>
+          <li><a href="gyik.html">GYIK</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="#">Garancia</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Schmeider Kft. Minden jog fenntartva.</p>
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast értesítés -->
+  <div class="toast" id="toast"></div>
+
+  <script src="cart.js"></script>
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    }
+
+    function toggleFaq(element) {
+      const isOpen = element.classList.contains('open');
+      
+      // Zárd be az összes nyitott kérdést
+      document.querySelectorAll('.faq-item.open').forEach(item => {
+        item.classList.remove('open');
+      });
+      
+      // Nyisd meg a kiválasztottat (ha nem volt nyitva)
+      if (!isOpen) {
+        element.classList.add('open');
+      }
+    }
+  </script>
+</body>
+</html>

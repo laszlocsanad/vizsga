@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schmeider Kft. | Vezető Elektronikai Megoldások</title>
+  <meta name="description" content="Schmeider Kft. - Megbízható partnere az innovatív elektronikai megoldásokban. Minőségi alkatrészek, élenjáró technológia, kiváló szolgáltatás.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigáció -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">S</div>
+        Schmeider Kft.
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Főoldal</a></li>
+        <li><a href="rolunk.html">Rólunk</a></li>
+        <li><a href="termekek.html">Termékek</a></li>
+        <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+        <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        <li>
+          <a href="kosar.html" class="cart-link">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM20 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="cart-count" id="cart-count"></span>
+          </a>
+        </li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Szekció -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>A Holnap <span>Technológiáját</span> Ma Alakítjuk</h1>
+        <p>A Schmeider Kft. élenjáró elektronikai alkatrészeket és megoldásokat szállít iparvállalatok számára világszerte. A precíziós mikrovezérlőktől a fejlett tápegységekig, mi vagyunk az Ön megbízható partnere az innovációban.</p>
+        <div class="hero-buttons">
+          <a href="termekek.html" class="btn btn-primary">Termékek Megtekintése</a>
+          <a href="rolunk.html" class="btn btn-secondary">Tovább Olvasok</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-graphic">
+          <div class="chip-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 2v2H7v2H5v2H3v8h2v2h2v2h2v2h6v-2h2v-2h2v-2h2V8h-2V6h-2V4h-2V2H9zm0 2h6v2h2v2h2v6h-2v2h-2v2H9v-2H7v-2H5v-6h2V6h2V4zm3 4c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statisztikák Szekció -->
+  <section class="stats">
+    <div class="stats-container">
+      <div class="stat-item">
+        <div class="stat-number">25+</div>
+        <div class="stat-label">Év Tapasztalat</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Elérhető Termék</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">12K</div>
+        <div class="stat-label">Elégedett Ügyfél</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">35</div>
+        <div class="stat-label">Kiszolgált Ország</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jellemzők Szekció -->
+  <section class="features">
+    <div class="section-header">
+      <p class="section-subtitle">Miért Minket Válasszon</p>
+      <h2 class="section-title">Mérnöki Kiválóság Minden Lépésben</h2>
+      <p class="section-desc">Évtizedes szakértelmet ötvözünk innovatív technológiával, hogy az elvárásokat felülmúló elektronikai megoldásokat nyújtsunk.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h3>Prémium Minőség</h3>
+        <p>Minden alkatrész szigorú teszteléseken esik át, hogy megfeleljen a nemzetközi minőségi szabványoknak. ISO 9001 tanúsított gyártási folyamatok garantálják a megbízhatóságot.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <h3>Gyors Szállítás</h3>
+        <p>Európa-szerte elérhető raktárainkkal és korszerűsített logisztikánkkal 24-48 órán belül szállítjuk az alkatrészeket sürgős projektekhez.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3>Garancia Védelem</h3>
+        <p>Minden termékünk átfogó garanciával érkezik. Dedikált támogatói csapatunk kezeli a cseréket és a műszaki segítségnyújtást.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <h3>Szakértői Támogatás</h3>
+        <p>Minősített mérnöki csapatunk műszaki konzultációt biztosít, segítve Önt a megfelelő alkatrészek kiválasztásában az Ön specifikus alkalmazásaihoz.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+          </svg>
+        </div>
+        <h3>Egyedi Megoldások</h3>
+        <p>Speciális igényei vannak? K+F csapatunk egyedi elektronikai megoldásokat fejleszt az Ön egyedi projekt igényei szerint.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zM12 6v6l4 2"/>
+          </svg>
+        </div>
+        <h3>0-24 Elérhetőség</h3>
+        <p>Online portálunk és ügyfélszolgálatunk a nap 24 órájában működik, így bármikor rendelhet és kérhet támogatást, amikor szüksége van rá.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Termék Előnézet -->
+  <section class="products-preview">
+    <div class="section-header">
+      <p class="section-subtitle">Termékeink</p>
+      <h2 class="section-title">Kiemelt Elektronika</h2>
+      <p class="section-desc">Fedezze fel legkeresettebb alkatrészeinket, amelyeket mérnökök és gyártók bíznak meg világszerte.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 2v2H7v2H5v2H3v8h2v2h2v2h2v2h6v-2h2v-2h2v-2h2V8h-2V6h-2V4h-2V2H9z"/>
+          </svg>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Mikrovezérlők</span>
+          <h3>SM-32F Pro Vezérlő</h3>
+          <p>Nagy teljesítményű 32-bites MCU integrált vezeték nélküli kapcsolattal.</p>
+          <span class="product-price">7 499 Ft</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Tápegységek</span>
+          <h3>PowerMax 500W Modul</h3>
+          <p>Ipari minőségű tápegység 95%-os hatékonysági besorolással.</p>
+          <span class="product-price">56 700 Ft</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+          </svg>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Szenzorok</span>
+          <h3>OptiSense Látómodul</h3>
+          <p>Fejlett optikai szenzor tömb gépi látás alkalmazásokhoz.</p>
+          <span class="product-price">22 650 Ft</span>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 3rem;">
+      <a href="termekek.html" class="btn btn-purple">Összes Termék Megtekintése</a>
+    </div>
+  </section>
+
+  <!-- CTA Szekció -->
+  <section class="cta" id="contact">
+    <div class="cta-content">
+      <h2>Készen Áll a Következő Projektjére?</h2>
+      <p>Lépjen kapcsolatba szakértői csapatunkkal. Segítünk megtalálni a tökéletes alkatrészeket az Ön alkalmazásához.</p>
+      <a href="kapcsolat.html" class="btn btn-primary">Kapcsolatfelvétel</a>
+    </div>
+  </section>
+
+  <!-- Lábléc -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          Schmeider Kft.
+        </a>
+        <p>Vezető elektronikai megoldások szolgáltatója 1999 óta. Minőségi alkatrészeket és innovatív technológiát szállítunk vállalkozások számára világszerte.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Termékek</h4>
+        <ul>
+          <li><a href="termekek.html">Mikrovezérlők</a></li>
+          <li><a href="termekek.html">Tápegységek</a></li>
+          <li><a href="termekek.html">Szenzorok</a></li>
+          <li><a href="termekek.html">Csatlakozók</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Vállalat</h4>
+        <ul>
+          <li><a href="rolunk.html">Rólunk</a></li>
+          <li><a href="rolunk.html">Csapatunk</a></li>
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="hirek.html">Hírek</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Támogatás</h4>
+        <ul>
+          <li><a href="#">Dokumentáció</a></li>
+          <li><a href="gyik.html">GYIK</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="#">Garancia</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Schmeider Kft. Minden jog fenntartva.</p>
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast értesítés -->
+  <div class="toast" id="toast"></div>
+
+  <script src="cart.js"></script>
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
